@@ -3,9 +3,11 @@
   "short_name": "Old Kraft",
   "description": "Strength is built",
   "lang": "es",
+  "id": "/OLD-KRAFT-/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#15161a",
   "theme_color": "#15161a",
   "icons": [
