@@ -895,7 +895,9 @@ window.okExit=function(){var done=false;function go(){if(done)return;done=true;t
    var e=fe.value.trim();
    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){say('Escribe un correo válido.',true);return}
    send.disabled=true;say('Enviando…');
-   var o=/^https?:$/.test(location.protocol)?{redirectTo:location.origin+location.pathname}:{};
+   var o={
+  redirectTo:'https://emmanuelmachuca223-png.github.io/OLD-KRAFT-/'
+};
    sb.auth.resetPasswordForEmail(e,o).then(function(r){
     if(r.error){send.disabled=false;
      say((r.error.status===429||/rate|security purposes|seconds/i.test(r.error.message||''))?'Pediste varios enlaces seguidos. Espera unos minutos e inténtalo otra vez.':'No se pudo enviar el correo. Revisa tu conexión e inténtalo de nuevo.',true);return}
