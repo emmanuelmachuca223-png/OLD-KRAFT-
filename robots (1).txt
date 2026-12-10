@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emmanuelmachuca223-png.github.io/OLD-KRAFT-/sitemap.xml
