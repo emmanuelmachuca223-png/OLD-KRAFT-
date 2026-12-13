@@ -834,7 +834,7 @@ window.okExit=function(){var done=false;function go(){if(done)return;done=true;t
     document.getElementById('mok').onclick=function(){var c=document.getElementById('mc').value.trim();if(!/^\d{6}$/.test(c)){mfaSay('Escribe los 6 dígitos.',true);return}
      mfaSay('Verificando…');mfaVerify(c).then(function(v){if(v.error){mfaSay('Código incorrecto. Inténtalo de nuevo.',true);return}location.reload()},function(){mfaSay('No se pudo verificar. Inténtalo de nuevo.',true)})}});
    document.getElementById('mfabtn').className=(d.nextLevel==='aal1')?'lo on':'lo'}).catch(function(){})}
- var sbt=document.getElementById('sentrybtn');if(sbt){sbt.onclick=function(){
+ var sbt=document.getElementById('sentrybtn');if(sbt){sbt.onclick=function sentryTestClick(){
    if(window.Sentry&&typeof Sentry.captureMessage==='function'){Sentry.captureMessage('[TEST] Prueba de Old Kraft (coach)',{level:'info',fingerprint:['old-kraft-sentry-test'],tags:{ctx:'prueba',rol:'coach',test:'true'}});ask('Prueba enviada. Debería aparecer en Sentry en 1 o 2 minutos.','Entendido',null,true)}
    else ask('Sentry no está cargado. Revisa tu conexión o un bloqueador de anuncios e inténtalo de nuevo.','Entendido',null,true)}}
   document.getElementById('mfabtn').onclick=function(){
