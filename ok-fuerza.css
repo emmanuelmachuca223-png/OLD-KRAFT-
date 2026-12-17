@@ -1,0 +1,51 @@
+/* Old Kraft · Comparador de fuerza · estilos propios (todo con prefijo okf-) */
+#okf-fab{position:fixed;right:12px;bottom:84px;z-index:900;display:none;align-items:center;gap:6px;padding:9px 13px;border-radius:22px;border:1px solid #ff8a1f;background:#14181f;color:#ff8a1f;font:700 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.5);cursor:pointer}
+#okf-fab.on{display:flex}
+#okf{position:fixed;inset:0;z-index:2000;display:none;flex-direction:column;width:100%;max-width:100vw;overflow:hidden;background:#0b0d10;color:#f2f4ef;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#okf.on{display:flex}
+#okf *{box-sizing:border-box}
+#okf .okf-h{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #2a2f38;background:#0b0d10;padding-top:max(12px,env(safe-area-inset-top))}
+#okf .okf-h b{font-size:15px;flex:1}
+#okf .okf-h small{display:block;color:#9aa1ad;font-weight:400;font-size:11px}
+#okf .okf-x{background:none;border:1px solid #2a2f38;color:#f2f4ef;border-radius:8px;padding:6px 12px;font-size:13px}
+#okf .okf-t{display:flex;gap:6px;padding:8px 10px;overflow-x:auto;border-bottom:1px solid #2a2f38}
+#okf .okf-t button{flex:0 0 auto;border:1px solid #2a2f38;background:#14181f;color:#c9ced6;border-radius:18px;padding:7px 13px;font-size:13px}
+#okf .okf-t button.on{border-color:#ff8a1f;color:#ff8a1f;font-weight:700}
+#okf .okf-b{flex:1;min-width:0;overflow-x:hidden;overflow-y:auto;padding:12px 12px 90px;-webkit-overflow-scrolling:touch}
+#okf h3{margin:14px 0 6px;font-size:15px}
+#okf h3:first-child{margin-top:2px}
+#okf p{margin:6px 0}
+#okf .mu{color:#9aa1ad;font-size:12px}
+#okf .okf-c{background:#14181f;border:1px solid #2a2f38;border-radius:12px;padding:12px;margin:10px 0}
+#okf label{display:block;margin:10px 0 3px;font-size:12px;color:#9aa1ad}
+#okf input,#okf select,#okf textarea{width:100%;background:#0b0d10;color:#f2f4ef;border:1px solid #2a2f38;border-radius:8px;padding:10px;font:16px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#okf textarea{min-height:64px}
+#okf input:focus,#okf select:focus,#okf textarea:focus{outline:none;border-color:#ff8a1f}
+#okf .g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#okf .okf-btn{background:#ff8a1f;color:#0b0d10;border:0;border-radius:10px;padding:12px 16px;font-weight:800;font-size:14px;margin-top:12px;width:100%}
+#okf .okf-btn.s{background:#14181f;color:#ff8a1f;border:1px solid #ff8a1f}
+#okf .okf-btn:disabled{opacity:.5}
+#okf .wrap{overflow-x:auto}
+#okf table{border-collapse:collapse;width:100%;font-size:12.5px}
+#okf th{background:#1a1f27;color:#ff8a1f;text-align:left;padding:7px 8px;white-space:nowrap;font-size:11.5px}
+#okf td{padding:7px 8px;border-top:1px solid #2a2f38;vertical-align:top}
+#okf td.nw{white-space:nowrap}
+#okf .tag{display:inline-block;border-radius:10px;padding:1px 7px;font-size:10.5px;font-weight:700;margin-left:4px;vertical-align:middle}
+#okf .tag.e{background:#3a2a10;color:#ffb35c}
+#okf .tag.m{background:#10361f;color:#6fe3a0}
+#okf .tag.n{background:#2a2f38;color:#9aa1ad}
+#okf .note{border-left:3px solid #ff8a1f;background:#14181f;padding:8px 10px;border-radius:0 8px 8px 0;margin:8px 0;font-size:12.5px}
+#okf .warn{border-left-color:#e5a000}
+#okf .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+#okf .chips button{border:1px solid #2a2f38;background:#14181f;color:#c9ced6;border-radius:14px;padding:5px 10px;font-size:12px}
+#okf .chips button.on{border-color:#ff8a1f;color:#ff8a1f}
+#okf svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#okf .lg{display:flex;flex-wrap:wrap;gap:10px;font-size:11.5px;color:#c9ced6;margin:4px 0}
+#okf .lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+#okf .ok{color:#6fe3a0}
+#okf .bad{color:#ff7a7a}
+#okf .g2>div{min-width:0}
+#okf label{overflow-wrap:anywhere}
+#okf input,#okf select,#okf textarea{min-width:0;max-width:100%}
+#okf .okf-t{max-width:100vw}
+#okf .okf-c{max-width:100%}
