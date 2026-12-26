@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Old Kraft · Mi progreso</title></head>
+<body style="margin:0;background:#0E0E10;color:#F4F4F5;font-family:system-ui">
+<p style="max-width:520px;margin:auto;padding:12px 16px 0"><a style="color:#FF7A00" href="./">← Volver a Old Kraft</a></p>
+<div id="app" style="padding:16px">Cargando…</div>
+<script src="supabase.min.js"></script>
+<script src="ok-progreso.js"></script>
+<script>
+const sb = supabase.createClient('https://gdwukkdypnbhzrmubsle.supabase.co', 'sb_publishable_laWFtFWYJ2UQbJMe6zW2_w_vqoru-hN');
+sb.auth.getSession().then(({ data }) => {
+  const el = document.getElementById('app');
+  if (!data.session) { el.innerHTML = 'Inicia sesión en <a style="color:#FF7A00" href="./">Old Kraft</a> y vuelve a esta página.'; return; }
+  el.style.padding = 0;
+  OKProgreso.mount(el, sb, data.session.user.id);
+});
+</script></body></html>
